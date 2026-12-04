@@ -321,3 +321,15 @@
     - James Ge
     - Martin J
     - Thorsten K
+
+- date: 2026-12-08
+  primaryVenue:
+    name: "The George"
+    coordinates: [51.5136, -0.112]
+    address: "213 Strand, London WC2R 1AP"
+    googleMapsLink: "https://maps.google.com/?q=The+George,+213+Strand,+London+WC2R+1AP"
+  note: "19:30 booking, if everyone likes the place."
+  attendees:
+    - Alex T
+    - Martin J
+    - Rico
